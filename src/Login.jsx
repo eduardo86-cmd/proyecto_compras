@@ -14,7 +14,7 @@ function Login() {
       return;
     }
 
-    // Login correcto (simulado)
+    
     navigate("/products");
   };
 

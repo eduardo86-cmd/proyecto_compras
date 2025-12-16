@@ -8,6 +8,7 @@ import Cart from "./Cart";
 import Login from "./Login";
 import Register from "./Register";
 import NotFound from "./NouFound";
+import Navbar from "./Navbar";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -18,6 +19,7 @@ function App() {
 
   return (
     <BrowserRouter>
+    <Navbar> </Navbar>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<Products />} />

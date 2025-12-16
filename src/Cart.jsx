@@ -1,9 +1,9 @@
 import { useNavigate } from "react-router-dom";
 
-function Cart({ cart, clearCart }) {
+function Cart({ cart, }) {
   const navigate = useNavigate();
 
-  // Calcular total
+  
   const total = cart.reduce((sum, p) => sum + p.price, 0);
 
   return (
@@ -24,9 +24,7 @@ function Cart({ cart, clearCart }) {
 
           <h3>Total: ${total}</h3>
 
-          <button onClick={clearCart}>
-            Vaciar carrito
-          </button>
+          
 
           <button onClick={() => navigate("/products")}>
             Seguir comprando
